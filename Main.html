@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Group 3 Finals SDG</title>
+  <link rel="icon" href="Black and White Simple Modern Letter G Monogram Logo.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display: flex; align-items: center; justify-content: center; gap: 0.8rem; margin-bottom: 1rem;">
+      <!-- Example SVG research icon -->
+      <img src="Black and White Simple Modern Letter G Monogram Logo.png" alt="Logo" width="36" height="36" />
+
+      <h1 style="margin: 0; font-size: 2.5rem; font-weight: 700; color: #388e3c;">Group3 STS</h1>
+    </div>
+    <h1>How Awareness Programs Help Families <br> Waste Less Food: Perspectives from Families, <br> LGU Officials,  and Waste Collectors</h1>
+    <p>Save Food, Save Earth, Support Communities</p>
+    <!-- The button to open the popup -->
+    <button class="btn-primary" onclick="openModal()">Join the Movement</button>
+    <button class="btn-primary" onclick="window.location.href='Videos.html'">Videos</button>
+    <button class="btn-primary" onclick="window.location.href='About.html'">About</button>
+ 
+    <!-- Popup Modal -->
+    <div id="joinModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+      <div class="modal-content" role="document">
+        <button onclick="closeModal()" aria-label="Close" class="close-btn" style="position:absolute; top:10px; right:10px; font-size:1.5rem;">&times;</button>
+        <form id="joinForm" action="https://api.web3forms.com/submit" method="POST" style="display:flex; flex-direction: column;">
+          <input type="hidden" name="access_key" value="45ae2f48-56de-4524-8351-ae9bae84d16d" />
+          <input type="hidden" name="redirect" value="https://yourwebsite.com/thank-you.html" />
+          <h3 id="modalTitle" style="color: #2e7d32; text-align: center; margin-bottom: 1rem;">Join the Movement</h3>
+          <label for="name" style="font-weight: 600; color:#2e7d32; margin-bottom: 0.25rem;">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required 
+            style="padding: 0.6rem; margin-bottom: 1rem; border-radius: 6px; border: 1px solid #ccc;">
+          <label for="email" style="font-weight: 600; color:#2e7d32; margin-bottom: 0.25rem;">Email Address</label>
+          <input type="email" id="emailInput" name="email" placeholder="Enter your email" required 
+            style="padding: 0.6rem; margin-bottom: 1.5rem; border-radius: 6px; border: 1px solid #ccc;" autocomplete="email">
+          <button type="submit" style="background-color: #4caf50; color: white; padding: 0.8rem; font-size: 1rem; border: none; border-radius: 25px; cursor: pointer; transition: background-color 0.3s ease;">Count Me In!</button>
+          <div id="formMessage" style="margin-top: 1rem; text-align: center; font-weight: 600;"></div>
+        </form>
+      </div>
+    </div>
+  </header>
+ 
+  <nav class="main-nav" aria-label="Primary navigation">
+    <ul>
+      <li><a href="#impact-stats">Introduction</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#discussion">Discussion</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+  </nav>
+ 
+  <main>
+    <!-- Introduction -->
+   <section id="impact-stats" class="stats fade-in" aria-label="Global food waste impact statistics" style="background: linear-gradient(135deg, #ade4bd, #79e489);">
+  <h2>Introduction</h2>
+  <p><strong></strong></p>
+  <p class="counter" data-target="1050000000" aria-label="1.05 billion tonnes of food wasted yearly">Food Waste Yearly</p>
+  <ul>
+    <li>Food waste is a huge global issue, with households playing a major role.</li>
+    <li>It causes big economic losses (about $1 trillion worldwide) and worsens hunger for millions.</li>
+    <li>Food waste harms the environment by increasing greenhouse gases and harming land and wildlife.</li>
+    <li>Education is needed to help families manage food and reduce waste.</li>
+    <li>This study looks at how awareness programs affect household food waste reduction.</li>
+    <p>Food waste produces <strong>8-10%</strong> of global greenhouse gas emissions.</p>
+  </ul>
+</section>
+
+    <!-- Methodology -->
+   <section id="methodology" class="fade-in" aria-label="Methodology of the study" style="background: linear-gradient(135deg, #ade4bd, #79e489);">
+  <h2>Methodology</h2>
+  <ul role="list">
+    <li>The study used an online survey to explore the impact of food waste awareness programs on families.</li>
+    <li>25 people participated, completing a privacy-protected Google Forms survey.</li>
+    <li>Questions covered meal planning, food storage, leftover use, waste sorting, and checking expiration dates.</li>
+    <li>Data were analyzed with simple statistics to observe attitude and behavior changes.</li>
+  </ul>
+</section>
+
+ 
+    <!-- Methodology -->
+    <section id="results" class="fade-in" aria-label="Study results on food waste habits" style="background: linear-gradient(135deg, #ade4bd, #79e489);">
+  <h2>Results</h2>
+  <ul>
+    <li>Most families practice good food waste habits:
+      <ul>
+        <li>80% plan meals ahead to reduce waste.</li>
+        <li>85% make efforts to store food properly.</li>
+        <li>75% regularly check expiration dates.</li>
+        <li>70% separate food waste from other trash.</li>
+      </ul>
+    </li>
+    <li>Among program participants:
+      <ul>
+        <li>65% said the program changed how they handle food waste.</li>
+        <li>70% felt their mindset about wasting food improved.</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+ 
+    <!-- Testimonials -->
+
+
+    <!-- Discussion -->
+   <section id="discussion" class="fade-in" aria-label="Discussion on food waste issues and solutions" style="background: linear-gradient(135deg, #ade4bd, #79e489);">
+  <h2>Discussion</h2>
+  <ul role="list">
+    <li>Food waste is also a problem in schools, partly due to unappealing meals and absenteeism.</li>
+    <li>Wasting food means wasting water, land, energy, labor, and money too.</li>
+    <li>Food waste in landfills generates greenhouse gases that worsen climate change.</li>
+    <li>It impacts food security and raises food prices for everyone.</li>
+    <li>Sustainable food systems and joint action at all levels are needed.</li>
+    <li>Technology and innovation, like online food sharing platforms and mobile processing units, can help reduce waste.</li>
+  </ul>
+</section>
+
+ 
+    <!-- Conclusion -->
+   <section id="conclusion" class="fade-in" aria-label="Conclusion on food waste awareness programs" style="background: linear-gradient(135deg, #ade4bd, #79e489); padding: 1.5rem; border-radius: 15px;">
+  <h2>Conclusion</h2>
+  <ul role="list">
+    <li>Awareness programs have a positive effect on how families manage food and view food waste.</li>
+    <li>Most participants’ families already use some food-saving habits.</li>
+    <li>Programs motivate positive behavior and attitude changes but challenges remain for some families.</li>
+    <li>Stronger teamwork between local councils, community groups, and waste management is important.</li>
+    <li>Future efforts should focus on education, participation, and behavior to improve food security, save money, and protect the environment.</li>
+  </ul>
+</section>
+
+
+ <!-- Recommended Books -->
+    <section class="fade-in" aria-label="Recommended books on reducing food waste" style="background: linear-gradient(135deg, #ade4bd, #79e489);">
+      <h2>Recommended Books</h2>
+      <ul role="list">
+        <li>
+          <a href="https://www.stopfoodwasteday.com/content/dam/compass-group/sfwd/cookbook/SFWD_Cookbook-2ndEdition-LowRes%20(DPS).pdf" target="_blank" rel="noopener noreferrer">
+            Waste-Free Kitchen Handbook: A Guide to Eating Well and Saving Money By Wasting Less Food by Dana Gunders
+          </a>
+        </li>
+        <li>
+          <a href="https://www.uom.ac.mu/foa/index.php/research-and-development/publications/115-fight-against-food-waste-free-e-recipe-book" target="_blank" rel="noopener noreferrer">
+            The Food Waste Fiasco by Clare Carnegie and Sarah Moore
+          </a>
+        </li>
+        <li>
+          <a href="https://archive.wwf.org.ph/wp-content/uploads/2021/09/The-Sustainable-Diner-Project_-2017-2021-Knowledge-Products.pdf" target="_blank" rel="noopener noreferrer">
+            Waste Not: How to Get the Most from Your Food by Dana Gunders
+          </a>
+        </li>
+        <li>
+          <a href="https://www.worldbiogasassociation.org/wp-content/uploads/2018/05/Global-Food-Waste-Management-Full-report-pdf.pdf" target="_blank" rel="noopener noreferrer">
+            American Wasteland: How America Throws Away Nearly Half of Its Food by Jonathan Bloom
+          </a>
+        </li>
+      </ul>
+    </section>
+
+ 
+    <!-- FAQ -->
+    <section id="faq" class="fade-in" aria-label="Frequently asked questions on food waste reduction" style="background: linear-gradient(135deg, #ade4bd, #79e489);">
+  <h2>FAQs</h2>
+  <dl class="faq">
+    <dt tabindex="0">What is the difference between "best before" and "use by" dates?</dt>
+    <dd>"Best before" dates indicate the peak quality of food; it may still be safe to eat after this date. "Use by" dates relate to food safety and should be strictly followed to avoid health risks.</dd>
+    
+    <dt tabindex="0">How can I safely store leftovers to reduce waste?</dt>
+    <dd>Cool leftovers promptly, use airtight containers, label with dates, and consume within 3-4 days to maintain freshness and avoid spoilage.</dd>
+    
+    <dt tabindex="0">Is it safe to freeze food past its expiry date?</dt>
+    <dd>Freezing can prolong the usability of food beyond expiry, but always follow manufacturer guidelines and check food quality visually and by smell after thawing.</dd>
+  </dl>
+</section>
+
+  </main>
+ 
+  <footer>
+    &copy; 2025 Group 3 SDG Finals. All rights reserved.
+  </footer>
+ 
+  <script src="script.js"></script>
+
+</body>
+</html>

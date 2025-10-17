@@ -1,0 +1,281 @@
+/* Base styles */
+    body {
+      background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f5f9f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #4CAF50, #81C784);
+      color: white;
+      text-align: center;
+      padding: 10rem 1rem 3rem 1rem;
+      position: relative;
+      background-image: url('Food.jpg');
+      background-size: cover;
+      background-position: center;
+      box-shadow: inset 0 0 0 1000px rgba(74, 103, 75, 0.7);
+    }
+    .main-nav {
+      max-width: 900px;
+      margin: 1rem auto 0 auto;
+      padding: 0 1rem;
+      background: #e8f5e9cc; /* translucent with blur */
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(46, 125, 50, 0.3);
+      display: flex;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      backdrop-filter: blur(6px);
+    }
+    .main-nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0.5rem 0;
+      margin: 0;
+    }
+    .main-nav a {
+      text-decoration: none;
+      color: #2e7d32;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+    .main-nav a:hover,
+    .main-nav a:focus {
+      color: #81c784;
+      outline: none;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto 4rem auto;
+      padding: 0 1rem;
+      display: block;
+    }
+    header h1 {
+      font-size: 2.0rem;
+      margin-bottom: 0.5rem;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.35);
+    }
+    header p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      margin: 0 auto;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+    }
+    .btn-primary {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 2rem;
+      transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 12px rgba(46,125,50,0.5);
+    }
+    .btn-primary:hover {
+      background-color: #27632a;
+      transform: scale(1.1);
+      box-shadow: 0 6px 18px rgba(39,99,42,0.7);
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1.1); }
+      50% { transform: scale(1.15); }
+    }
+    section {
+      position: relative;
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+      border-left: 4px solid #4caf50;
+    }
+    section:hover {
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    h2 {
+      color: #388e3c;
+      border-bottom: 3px solid #81c784;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1.5rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+      list-style: none;
+    }
+    ul li {
+      margin-bottom: 0.8rem;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+    }
+    ul li svg {
+      fill: #4CAF50;
+      width: 20px;
+      height: 20px;
+      margin-right: 0.6rem;
+      flex-shrink: 0;
+    }
+    .stats p,
+    .stats .counter {
+      font-size: 1.1rem;
+      margin: 0.8rem 0;
+    }
+    .counter {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #2e7d32;
+      margin-bottom: 0.2rem;
+    }
+    .placeholder {
+      font-style: italic;
+      color: #888;
+      font-size: 1.1rem;
+      padding: 1rem 0;
+      text-align: center;
+    }
+    .testimonial {
+      font-style: italic;
+      border-left: 4px solid #81c784;
+      padding-left: 1rem;
+      margin-bottom: 1.5rem;
+      color: #555;
+    }
+    .faq {
+      margin-top: 1rem;
+    }
+    .faq dt {
+      font-weight: bold;
+      cursor: pointer;
+      position: relative;
+      padding-right: 20px;
+      margin-top: 1rem;
+    }
+    .faq dt::after {
+      content: '➕';
+      position: absolute;
+      right: 0;
+    }
+    .faq dt.open::after {
+      content: '➖';
+    }
+    .faq dd {
+      margin: 0.5rem 0 1rem 0;
+      display: none;
+      color: #444;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem 0;
+      background: #e8f5e9;
+      color: #4a7d40;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+      .btn-primary {
+        width: 100%;
+        padding: 1rem;
+        font-size: 1.2rem;
+      }
+    }
+
+    /* Modal styles with fade-in */
+    #joinModal {
+      opacity: 0;
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      transition: opacity 0.3s ease;
+    }
+    #joinModal.show {
+      display: flex !important;
+      opacity: 1;
+    }
+    #joinModal .modal-content {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      text-align: center;
+      position: relative;
+    }
+    #joinModal h3 {
+      margin-bottom: 1rem;
+      color: #388e3c;
+    }
+    #joinModal input[type="email"] {
+      width: 80%;
+      padding: 0.5rem;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: border-color 0.3s ease;
+    }
+    #joinModal input[type="email"]:focus {
+      outline: none;
+      border-color: #4CAF50;
+      box-shadow: 0 0 5px #4CAF50;
+    }
+    #joinModal button {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 20px;
+      cursor: pointer;
+      margin: 0 0.5rem;
+      transition: background-color 0.3s ease;
+    }
+    #joinModal button:hover {
+      background-color: #27632a;
+    }
+    #joinModal .close-btn {
+      background-color: #aaa;
+    }
+    #joinModal .close-btn:hover {
+      background-color: #555;
+    }
+    #successMessage {
+      color: #2e7d32;
+      font-weight: bold;
+      margin-top: 1rem;
+    }
+
+    /* Fade-in animation for sections */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease-out;
+      will-change: opacity, transform;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
